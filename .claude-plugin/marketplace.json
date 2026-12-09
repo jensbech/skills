@@ -17,6 +17,16 @@
         "./skills/thorough-report"
       ],
       "license": "CC0-1.0"
+    },
+    {
+      "name": "docs-skills",
+      "description": "Lean, plain documentation: READMEs and explanations checked against the code, in English or Norwegian.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/lean-docs"
+      ],
+      "license": "CC0-1.0"
     }
   ]
 }
